@@ -16,7 +16,7 @@ Or run `python main.py` for a command-line demonstration.
 | Member | File | Responsibility |
 |---|---|---|
 | 1 | `parser.py` | Gemini API / natural-language parsing |
-| 2 | `optimizer.py` | Budget-aware cart selection |
+| 2 | `optimizer.py` | Budget-aware cart selection, editable cart functionality, quantity adjustments and budget tracking |
 | 3 | `paypal_api.py` | PayPal Sandbox Orders API |
 | 4 | `main.py` | Integrate modules, review pull requests |
 | 5 | `app.py` | Streamlit interface |
