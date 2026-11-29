@@ -18,9 +18,9 @@ Or run `python main.py` for a command-line demonstration.
 | Brigitte | `parser.py` | Gemini API / natural-language parsing |
 | Yashmit | `optimizer.py`, `ui/cart_display.py` | Budget-aware cart selection, editable cart functionality, quantity adjustments, item removal, cart totals, remaining budget and budget/stock warnings |
 | Andrew | `paypal_api.py` | PayPal Sandbox Orders API |
-| Integration Lead | `main.py` | Integrate modules, review pull requests |
-| Frontend Developer | `app.py` | Streamlit interface |
-| Set | `data/products.json`, `tests/` | Product data and tests |
+| Michael | `main.py` | Integrate modules, review pull requests |
+| Set | `app.py` | Streamlit interface |
+| 6 | `data/products.json`, `tests/` | Product data and tests |
 
 ## Shared contracts (agree before changing)
 
