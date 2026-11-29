@@ -15,12 +15,12 @@ Or run `python main.py` for a command-line demonstration.
 
 | Member | File | Responsibility |
 |---|---|---|
-| 1 | `parser.py` | Gemini API / natural-language parsing |
-| 2 | `optimizer.py` | Budget-aware cart selection, editable cart functionality, quantity adjustments and budget tracking |
-| 3 | `paypal_api.py` | PayPal Sandbox Orders API |
-| 4 | `main.py` | Integrate modules, review pull requests |
-| 5 | `app.py` | Streamlit interface |
-| 6 | `data/products.json`, `tests/` | Product data and tests |
+| Brigitte | `parser.py` | Gemini API / natural-language parsing |
+| Yashmit | `optimizer.py`, `ui/cart_display.py` | Budget-aware cart selection, editable cart functionality, quantity adjustments, item removal, cart totals, remaining budget and budget/stock warnings |
+| Andrew | `paypal_api.py` | PayPal Sandbox Orders API |
+| Integration Lead | `main.py` | Integrate modules, review pull requests |
+| Frontend Developer | `app.py` | Streamlit interface |
+| Set | `data/products.json`, `tests/` | Product data and tests |
 
 ## Shared contracts (agree before changing)
 
